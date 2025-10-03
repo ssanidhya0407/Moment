@@ -6,8 +6,37 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		1C4B9A522E8FC1130040C156 /* FirebaseAI in Frameworks */ = {isa = PBXBuildFile; productRef = 1C4B9A512E8FC1130040C156 /* FirebaseAI */; };
+		1C4B9A542E8FC1130040C156 /* FirebaseAnalytics in Frameworks */ = {isa = PBXBuildFile; productRef = 1C4B9A532E8FC1130040C156 /* FirebaseAnalytics */; };
+		1C4B9A562E8FC1130040C156 /* FirebaseAnalyticsCore in Frameworks */ = {isa = PBXBuildFile; productRef = 1C4B9A552E8FC1130040C156 /* FirebaseAnalyticsCore */; };
+		1C4B9A582E8FC1130040C156 /* FirebaseAnalyticsIdentitySupport in Frameworks */ = {isa = PBXBuildFile; productRef = 1C4B9A572E8FC1130040C156 /* FirebaseAnalyticsIdentitySupport */; };
+		1C4B9A5A2E8FC1130040C156 /* FirebaseAppCheck in Frameworks */ = {isa = PBXBuildFile; productRef = 1C4B9A592E8FC1130040C156 /* FirebaseAppCheck */; };
+		1C4B9A772E8FC2520040C156 /* FirebaseDatabase in Frameworks */ = {isa = PBXBuildFile; productRef = 1C4B9A762E8FC2520040C156 /* FirebaseDatabase */; };
+		1C4B9A982E8FCA1C0040C156 /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1C4B9A972E8FCA1C0040C156 /* WidgetKit.framework */; };
+		1C4B9A9A2E8FCA1C0040C156 /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1C4B9A992E8FCA1C0040C156 /* SwiftUI.framework */; };
+		1C4B9ABB2E8FD2240040C156 /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 1C4B9ABA2E8FD2240040C156 /* GoogleService-Info.plist */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		1C4B9AB02E8FCA1D0040C156 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
 /* Begin PBXFileReference section */
 		1C4B9A302E8FBEC40040C156 /* Moment.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Moment.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		1C4B9A962E8FCA1C0040C156 /* RecordingLiveActivityExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = RecordingLiveActivityExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		1C4B9A972E8FCA1C0040C156 /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
+		1C4B9A992E8FCA1C0040C156 /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
+		1C4B9ABA2E8FD2240040C156 /* GoogleService-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
@@ -17,6 +46,14 @@
 				Info.plist,
 			);
 			target = 1C4B9A2F2E8FBEC40040C156 /* Moment */;
+		};
+		1C4B9AB72E8FCD290040C156 /* Exceptions for "Shared" folder in "RecordingLiveActivityExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				"Notification+Names.swift",
+				RecordingAttributes.swift,
+			);
+			target = 1C4B9A952E8FCA1C0040C156 /* RecordingLiveActivityExtension */;
 		};
 /* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
@@ -29,6 +66,14 @@
 			path = Moment;
 			sourceTree = "<group>";
 		};
+		1C4B9AB32E8FCCFB0040C156 /* Shared */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				1C4B9AB72E8FCD290040C156 /* Exceptions for "Shared" folder in "RecordingLiveActivityExtension" target */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -36,6 +81,21 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				1C4B9A772E8FC2520040C156 /* FirebaseDatabase in Frameworks */,
+				1C4B9A582E8FC1130040C156 /* FirebaseAnalyticsIdentitySupport in Frameworks */,
+				1C4B9A542E8FC1130040C156 /* FirebaseAnalytics in Frameworks */,
+				1C4B9A562E8FC1130040C156 /* FirebaseAnalyticsCore in Frameworks */,
+				1C4B9A5A2E8FC1130040C156 /* FirebaseAppCheck in Frameworks */,
+				1C4B9A522E8FC1130040C156 /* FirebaseAI in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1C4B9A932E8FCA1C0040C156 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1C4B9A9A2E8FCA1C0040C156 /* SwiftUI.framework in Frameworks */,
+				1C4B9A982E8FCA1C0040C156 /* WidgetKit.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -45,7 +105,10 @@
 		1C4B9A272E8FBEC40040C156 = {
 			isa = PBXGroup;
 			children = (
+				1C4B9ABA2E8FD2240040C156 /* GoogleService-Info.plist */,
+				1C4B9AB32E8FCCFB0040C156 /* Shared */,
 				1C4B9A322E8FBEC40040C156 /* Moment */,
+				1C4B9A752E8FC2520040C156 /* Frameworks */,
 				1C4B9A312E8FBEC40040C156 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -54,8 +117,18 @@
 			isa = PBXGroup;
 			children = (
 				1C4B9A302E8FBEC40040C156 /* Moment.app */,
+				1C4B9A962E8FCA1C0040C156 /* RecordingLiveActivityExtension.appex */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		1C4B9A752E8FC2520040C156 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				1C4B9A972E8FCA1C0040C156 /* WidgetKit.framework */,
+				1C4B9A992E8FCA1C0040C156 /* SwiftUI.framework */,
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -68,6 +141,7 @@
 				1C4B9A2C2E8FBEC40040C156 /* Sources */,
 				1C4B9A2D2E8FBEC40040C156 /* Frameworks */,
 				1C4B9A2E2E8FBEC40040C156 /* Resources */,
+				1C4B9AB02E8FCA1D0040C156 /* Embed Foundation Extensions */,
 			);
 			buildRules = (
 			);
@@ -75,13 +149,39 @@
 			);
 			fileSystemSynchronizedGroups = (
 				1C4B9A322E8FBEC40040C156 /* Moment */,
+				1C4B9AB32E8FCCFB0040C156 /* Shared */,
 			);
 			name = Moment;
 			packageProductDependencies = (
+				1C4B9A512E8FC1130040C156 /* FirebaseAI */,
+				1C4B9A532E8FC1130040C156 /* FirebaseAnalytics */,
+				1C4B9A552E8FC1130040C156 /* FirebaseAnalyticsCore */,
+				1C4B9A572E8FC1130040C156 /* FirebaseAnalyticsIdentitySupport */,
+				1C4B9A592E8FC1130040C156 /* FirebaseAppCheck */,
+				1C4B9A762E8FC2520040C156 /* FirebaseDatabase */,
 			);
 			productName = Moment;
 			productReference = 1C4B9A302E8FBEC40040C156 /* Moment.app */;
 			productType = "com.apple.product-type.application";
+		};
+		1C4B9A952E8FCA1C0040C156 /* RecordingLiveActivityExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1C4B9AAC2E8FCA1D0040C156 /* Build configuration list for PBXNativeTarget "RecordingLiveActivityExtension" */;
+			buildPhases = (
+				1C4B9A922E8FCA1C0040C156 /* Sources */,
+				1C4B9A932E8FCA1C0040C156 /* Frameworks */,
+				1C4B9A942E8FCA1C0040C156 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = RecordingLiveActivityExtension;
+			packageProductDependencies = (
+			);
+			productName = RecordingLiveActivityExtension;
+			productReference = 1C4B9A962E8FCA1C0040C156 /* RecordingLiveActivityExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
 		};
 /* End PBXNativeTarget section */
 
@@ -96,6 +196,9 @@
 					1C4B9A2F2E8FBEC40040C156 = {
 						CreatedOnToolsVersion = 26.0.1;
 					};
+					1C4B9A952E8FCA1C0040C156 = {
+						CreatedOnToolsVersion = 26.0.1;
+					};
 				};
 			};
 			buildConfigurationList = 1C4B9A2B2E8FBEC40040C156 /* Build configuration list for PBXProject "Moment" */;
@@ -107,18 +210,30 @@
 			);
 			mainGroup = 1C4B9A272E8FBEC40040C156;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				1C4B9A502E8FC1130040C156 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 1C4B9A312E8FBEC40040C156 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
 				1C4B9A2F2E8FBEC40040C156 /* Moment */,
+				1C4B9A952E8FCA1C0040C156 /* RecordingLiveActivityExtension */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
 		1C4B9A2E2E8FBEC40040C156 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1C4B9ABB2E8FD2240040C156 /* GoogleService-Info.plist in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1C4B9A942E8FCA1C0040C156 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -129,6 +244,13 @@
 
 /* Begin PBXSourcesBuildPhase section */
 		1C4B9A2C2E8FBEC40040C156 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1C4B9A922E8FCA1C0040C156 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -148,9 +270,10 @@
 				DEVELOPMENT_TEAM = 5P9MT7PS5M;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = Moment/Info.plist;
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Moment needs microphone access to record your voice journals.";
+				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "Moment transcribes your speech so you can read and search your voice moments.";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
-				INFOPLIST_KEY_UIMainStoryboardFile = Main;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -180,9 +303,10 @@
 				DEVELOPMENT_TEAM = 5P9MT7PS5M;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = Moment/Info.plist;
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Moment needs microphone access to record your voice journals.";
+				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "Moment transcribes your speech so you can read and search your voice moments.";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
-				INFOPLIST_KEY_UIMainStoryboardFile = Main;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -323,6 +447,66 @@
 			};
 			name = Release;
 		};
+		1C4B9AAD2E8FCA1D0040C156 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 5P9MT7PS5M;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = RecordingLiveActivity/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = RecordingLiveActivity;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = sanidhya.Moment.RecordingLiveActivity;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		1C4B9AAE2E8FCA1D0040C156 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 5P9MT7PS5M;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = RecordingLiveActivity/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = RecordingLiveActivity;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = sanidhya.Moment.RecordingLiveActivity;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -344,7 +528,60 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
+		1C4B9AAC2E8FCA1D0040C156 /* Build configuration list for PBXNativeTarget "RecordingLiveActivityExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1C4B9AAD2E8FCA1D0040C156 /* Debug */,
+				1C4B9AAE2E8FCA1D0040C156 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		1C4B9A502E8FC1130040C156 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 12.3.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		1C4B9A512E8FC1130040C156 /* FirebaseAI */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 1C4B9A502E8FC1130040C156 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAI;
+		};
+		1C4B9A532E8FC1130040C156 /* FirebaseAnalytics */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 1C4B9A502E8FC1130040C156 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAnalytics;
+		};
+		1C4B9A552E8FC1130040C156 /* FirebaseAnalyticsCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 1C4B9A502E8FC1130040C156 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAnalyticsCore;
+		};
+		1C4B9A572E8FC1130040C156 /* FirebaseAnalyticsIdentitySupport */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 1C4B9A502E8FC1130040C156 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAnalyticsIdentitySupport;
+		};
+		1C4B9A592E8FC1130040C156 /* FirebaseAppCheck */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 1C4B9A502E8FC1130040C156 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAppCheck;
+		};
+		1C4B9A762E8FC2520040C156 /* FirebaseDatabase */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 1C4B9A502E8FC1130040C156 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseDatabase;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 1C4B9A282E8FBEC40040C156 /* Project object */;
 }
